@@ -1,0 +1,474 @@
+<!DOCTYPE HTML>
+
+<!--
+	Editorial by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+<head>
+<title>YMCA Mobile Learning Platform | Dalice Travillion</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, user-scalable=no" name="viewport"/>
+<link rel="icon" type="image/png" href="favicon.png"/>
+<link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<link href="assets/css/main.css" rel="stylesheet"/>
+<style>
+
+
+			:root {
+				--accent-green: #3F5F4A;
+				--accent-oxblood: #6E2233;
+				--text-dark: #2f343a;
+				--text-soft: #000000;
+			}
+
+			body, input, select, textarea {
+				color: #000000;
+			}
+
+			a,
+			a:hover {
+				color: var(--accent-green);
+			}
+
+			#header .logo,
+			h1, h2, h3, h4, h5, h6 {
+				color: var(--text-dark);
+			}
+
+			#header {
+				border-bottom-color: rgba(63, 95, 74, 0.35);
+			}
+
+			#header .logo strong {
+				color: var(--text-dark);
+			}
+
+			#menu > header.major > h2:after,
+			header.major > h2:after {
+				background: var(--accent-green);
+			}
+
+			.button,
+			input[type="submit"],
+			input[type="reset"],
+			input[type="button"],
+			button {
+				box-shadow: inset 0 0 0 2px var(--accent-green);
+				color: var(--accent-green) !important;
+			}
+
+			.button:hover,
+			input[type="submit"]:hover,
+			input[type="reset"]:hover,
+			input[type="button"]:hover,
+			button:hover {
+				box-shadow: inset 0 0 0 2px var(--accent-oxblood);
+				color: var(--accent-oxblood) !important;
+			}
+
+			#banner .content .eyebrow {
+				display: block;
+				font-size: 0.9em;
+				font-weight: 700;
+				letter-spacing: 0.12em;
+				text-transform: uppercase;
+				color: var(--accent-green);
+				margin: 0 0 0.75rem 0;
+			}
+
+			#banner .content h1 {
+				margin-bottom: 0.35em;
+			}
+
+			#banner .content h2 {
+				font-size: 1.8em;
+				line-height: 1.35;
+				margin: 0 0 0.5em 0;
+			}
+
+			#banner .content .subhead {
+				font-size: 1.1em;
+				line-height: 1.7;
+				max-width: 36rem;
+				margin-bottom: 1.25rem;
+			}
+
+			#banner .content .intro-copy {
+				max-width: 36rem;
+			}
+
+			#banner .image.object img {
+				object-fit: cover;
+			}
+
+			.section-intro {
+				max-width: 46rem;
+				margin-bottom: 2rem;
+			}
+
+			.descriptor {
+				display: block;
+				font-size: 1rem;
+				font-weight: 500;
+				color: #000000;
+				margin-top: 0.25rem;
+			}
+
+			.posts article p {
+				margin-bottom: 1.35rem;
+			}
+
+			.image.fit-thumb img {
+				height: 14rem;
+				object-fit: cover;
+			}
+
+			.gallery-grid {
+				display: grid;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 1.5rem;
+			}
+
+			.gallery-grid .image img {
+				width: 100%;
+				height: 12rem;
+				object-fit: cover;
+				border-radius: 0.375rem;
+			}
+
+			.capabilities {
+				display: grid;
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+				gap: 0.5rem 2rem;
+				padding-left: 1.25rem;
+			}
+
+			#sidebar .contact a {
+				border-bottom: 0;
+			}
+
+			#footer .copyright {
+				font-size: 0.9em;
+			}
+			/* Centered home hero */
+			#banner.home-hero {
+				justify-content: center;
+				text-align: center;
+			}
+
+			#banner.home-hero .content {
+				width: 100%;
+				max-width: 58rem;
+				margin: 0 auto;
+			}
+
+			#banner.home-hero .content header,
+			#banner.home-hero .content .intro-copy,
+			#banner.home-hero .content .subhead {
+				max-width: 100%;
+				margin-left: auto;
+				margin-right: auto;
+			}
+
+			#banner.home-hero .actions {
+				justify-content: center;
+			}
+
+
+			@media screen and (max-width: 980px) {
+				.gallery-grid,
+				.capabilities {
+					grid-template-columns: 1fr;
+				}
+
+				#banner .content h2 {
+					font-size: 1.5em;
+				}
+			}
+		
+.project-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem;
+    margin-top: 2rem;
+}
+.project-links article {
+    border-top: solid 1px rgba(210, 215, 217, 0.75);
+    padding-top: 2rem;
+}
+.project-links article .image img {
+    width: 100%;
+    height: 18rem;
+    object-fit: cover;
+}
+.lens-list {
+    margin-top: 1.5rem;
+}
+@media screen and (max-width: 980px) {
+    .project-links { grid-template-columns: 1fr; }
+}
+
+
+/* Local UX case study pages */
+.case-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem 2rem;
+  margin: 2rem 0 2.5rem 0;
+  padding: 1.5rem 0;
+  border-top: solid 1px rgba(210, 215, 217, 0.75);
+  border-bottom: solid 1px rgba(210, 215, 217, 0.75);
+}
+.case-meta p { margin: 0; }
+.case-meta strong { display: block; margin-bottom: 0.15rem; }
+.case-callout {
+  border-left: solid 3px var(--accent-green);
+  padding-left: 1.5rem;
+  margin: 1.5rem 0 2.5rem 0;
+  max-width: 54rem;
+}
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+.case-card {
+  border-top: solid 1px rgba(210, 215, 217, 0.75);
+  padding-top: 1.5rem;
+}
+.case-card h3 { margin-bottom: 0.65rem; }
+.case-list li { margin-bottom: 0.65rem; }
+.project-note {
+  font-size: 0.95em;
+  color: #000000;
+  margin-top: 2rem;
+}
+@media screen and (max-width: 980px) {
+  .case-meta, .case-grid { grid-template-columns: 1fr; }
+}
+
+
+.case-hero-image {
+  display: block;
+  margin: 2rem 0 3rem 0;
+  border-bottom: 0;
+}
+.case-hero-image img {
+  width: 100%;
+  max-height: 34rem;
+  object-fit: contain;
+  object-position: center;
+  background: #f5f6f7;
+  border-radius: 0.375rem;
+  border: solid 1px rgba(210, 215, 217, 0.75);
+  padding: 0.75rem;
+}
+.case-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0 3rem 0;
+}
+.case-gallery figure {
+  margin: 0;
+  border-top: solid 1px rgba(210, 215, 217, 0.75);
+  padding-top: 1rem;
+}
+.case-gallery a {
+  border-bottom: 0;
+  display: block;
+}
+.case-gallery img {
+  width: 100%;
+  height: 22rem;
+  object-fit: contain;
+  object-position: center;
+  background: #f5f6f7;
+  border-radius: 0.375rem;
+  border: solid 1px rgba(210, 215, 217, 0.75);
+  padding: 0.75rem;
+}
+.case-gallery figcaption {
+  color: #000000;
+  font-size: 0.9em;
+  line-height: 1.55;
+  margin-top: 0.75rem;
+}
+@media screen and (max-width: 980px) {
+  .case-gallery { grid-template-columns: 1fr; }
+  .case-gallery img { height: auto; max-height: 30rem; }
+  .case-hero-image img { max-height: 30rem; }
+}
+
+</style>
+</head>
+<body class="is-preload">
+<div id="wrapper">
+<div id="main">
+<div class="inner">
+<header id="header">
+<a class="logo" href="index.html"><span class="site-name">Dalice Travillion</span><span class="site-title">Information &amp; Access Specialist</span></a>
+</header>
+<section>
+<header class="major">
+<h2>YMCA Mobile Learning Platform</h2>
+<span class="descriptor">Information structure, mobile learning, and access-centered UX.</span>
+</header>
+<p class="section-intro">A local, restyled case study adapted from the original YMCA UX project.</p>
+<a class="case-hero-image" href="images/projects/ymca/ymca-01-header.png" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform project image preview" src="images/projects/ymca/ymca-01-header.png"/></a>
+<div class="case-meta">
+<p><strong>Project Type</strong>Mobile learning platform concept</p>
+<p><strong>Client / Context</strong>General Assembly student project</p>
+<p><strong>Duration</strong>Two-week sprint</p>
+<p><strong>Role</strong>Researcher, UI / Visual Designer</p>
+<p><strong>Methods</strong>Market research, personas, experience mapping, wireframes, prototyping, usability testing</p>
+<p><strong>Tools</strong>Sketch, Figma, G Suite, Miro, paper and pencil</p>
+</div>
+<div class="case-callout">
+<p>This project is included as Access &amp; Experience work because it shows how educational content can be organized into a clear mobile pathway. The archival / MLIS connection is not the visual style alone, but the information behavior underneath it: how users find, resume, understand, and move through structured learning materials.</p>
+</div>
+<div class="case-grid">
+<article class="case-card">
+<h3>Original Project Context</h3>
+<p>The YMCA of Los Angeles needed a mobile-first learning platform concept for teens and young adults in low-income communities. The project focused on accessible life-skills education that could be used on the go, especially for users who rely heavily on smartphones.</p>
+</article>
+<article class="case-card">
+<h3>Information Problem</h3>
+<p>The central challenge was not simply designing screens; it was organizing learning content into a structure that made sense for first-time users, returning learners, and people with limited time or inconsistent access.</p>
+</article>
+</div>
+<header class="major"><h2>Project Images</h2></header>
+<p class="section-intro">Selected visuals from the original project, included here to preserve the case study’s visual context while keeping the page aligned with the current portfolio style.</p>
+<div class="case-gallery">
+<figure>
+<a href="images/projects/ymca/ymca-01-header.png" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: YMCA mobile learning platform overview visual." loading="lazy" src="images/projects/ymca/ymca-01-header.png"/></a>
+<figcaption>YMCA mobile learning platform overview visual.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-02-phone-mockup.png" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: Mobile app mockup showing the YMCA learning platform concept." loading="lazy" src="images/projects/ymca/ymca-02-phone-mockup.png"/></a>
+<figcaption>Mobile app mockup showing the YMCA learning platform concept.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-03-persona.png" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: User persona and learning context." loading="lazy" src="images/projects/ymca/ymca-03-persona.png"/></a>
+<figcaption>User persona and learning context.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-04-experience-map.png" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: Experience mapping and user pathway planning." loading="lazy" src="images/projects/ymca/ymca-04-experience-map.png"/></a>
+<figcaption>Experience mapping and user pathway planning.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-05-affinity-map.jpg" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: Affinity mapping and early research synthesis." loading="lazy" src="images/projects/ymca/ymca-05-affinity-map.jpg"/></a>
+<figcaption>Affinity mapping and early research synthesis.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-06-competitive-analysis.png" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: Competitive analysis of related youth and learning platforms." loading="lazy" src="images/projects/ymca/ymca-06-competitive-analysis.png"/></a>
+<figcaption>Competitive analysis of related youth and learning platforms.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-07-site-map.png" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: Site map and information architecture planning." loading="lazy" src="images/projects/ymca/ymca-07-site-map.png"/></a>
+<figcaption>Site map and information architecture planning.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-08-user-flow.png" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: User flow for starting a new course and resuming a lesson." loading="lazy" src="images/projects/ymca/ymca-08-user-flow.png"/></a>
+<figcaption>User flow for starting a new course and resuming a lesson.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-09-sketches-1.png" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: Early screen sketches and navigation exploration." loading="lazy" src="images/projects/ymca/ymca-09-sketches-1.png"/></a>
+<figcaption>Early screen sketches and navigation exploration.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-10-sketches-2.png" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: Additional sketches for course and support interactions." loading="lazy" src="images/projects/ymca/ymca-10-sketches-2.png"/></a>
+<figcaption>Additional sketches for course and support interactions.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-11-mid-fi-wireframes.png" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: Mid-fidelity wireframes showing screen structure and sequence." loading="lazy" src="images/projects/ymca/ymca-11-mid-fi-wireframes.png"/></a>
+<figcaption>Mid-fidelity wireframes showing screen structure and sequence.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-12-screen-mockups.png" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: Interface mockups showing onboarding and course navigation." loading="lazy" src="images/projects/ymca/ymca-12-screen-mockups.png"/></a>
+<figcaption>Interface mockups showing onboarding and course navigation.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-13-usability-1.png" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: Usability testing notes and interface revisions." loading="lazy" src="images/projects/ymca/ymca-13-usability-1.png"/></a>
+<figcaption>Usability testing notes and interface revisions.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-14-usability-2.png" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: Usability revision showing course and support changes." loading="lazy" src="images/projects/ymca/ymca-14-usability-2.png"/></a>
+<figcaption>Usability revision showing course and support changes.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-15-device-mockup.jpg" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: Device mockup showing the app experience across screens." loading="lazy" src="images/projects/ymca/ymca-15-device-mockup.jpg"/></a>
+<figcaption>Device mockup showing the app experience across screens.</figcaption>
+</figure>
+<figure>
+<a href="images/projects/ymca/ymca-16-phone-render.jpg" rel="noopener" target="_blank"><img alt="YMCA Mobile Learning Platform: Presentation render of the YMCA mobile concept." loading="lazy" src="images/projects/ymca/ymca-16-phone-render.jpg"/></a>
+<figcaption>Presentation render of the YMCA mobile concept.</figcaption>
+</figure>
+</div>
+<header class="major"><h2>Process</h2></header>
+<ul class="case-list">
+<li><strong>Research and comparison:</strong> Reviewed youth programs and e-learning platforms to understand gaps in mobile learning, course navigation, and user engagement.</li>
+<li><strong>User insight:</strong> Interviews showed that flexibility and convenience mattered, but users still wanted clearer interaction, instructor connection, and video-first content.</li>
+<li><strong>Flow design:</strong> Developed separate paths for new and returning users so onboarding, course discovery, lesson continuation, and support could each be easier to follow.</li>
+<li><strong>Testing and revision:</strong> Usability findings led to clearer lesson routing, stronger visual hierarchy, and a more visible “Ask Instructor” support action.</li>
+</ul>
+<header class="major"><h2>Access &amp; Organization Lens</h2></header>
+<div class="case-grid">
+<article class="case-card">
+<h3>Navigation</h3>
+<p>Designed around the user’s need to enter, pause, resume, and complete learning material without losing context.</p>
+</article>
+<article class="case-card">
+<h3>Hierarchy</h3>
+<p>Used visual priority and content grouping to make course choices, lesson status, and support features easier to understand.</p>
+</article>
+<article class="case-card">
+<h3>Instructional Access</h3>
+<p>Connected design decisions to learning conditions: limited time, mobile use, and the need for clear support during independent learning.</p>
+</article>
+<article class="case-card">
+<h3>Current Relevance</h3>
+<p>Demonstrates information structuring, user pathways, usability testing, and access-centered communication.</p>
+</article>
+</div>
+<header class="major"><h2>Outcome</h2></header>
+<p>The final concept centered on seamless onboarding, easy course resumption, live Q&amp;A / instructor engagement, and a video-first learning experience. As part of this portfolio, the project shows how my design background supports a larger practice of organizing information so people can move through it with less friction.</p>
+<ul class="actions">
+<li><a class="button" href="information-structure-navigation.html">Back to Access Project Overview</a></li>
+</ul>
+<p class="project-note">This local case study was adapted from an earlier UX portfolio project and restyled to match the current site.</p>
+</section>
+<footer class="site-footer">
+<p class="copyright">© Dalice Travillion.</p>
+</footer>
+</div>
+</div>
+<div class="inactive" id="sidebar">
+<div class="inner">
+<!-- Menu -->
+<nav id="menu">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="index.html#archival-collections">Archival &amp; Collections</a></li>
+<li><a href="index.html#access-experience">Access &amp; Experience</a></li>
+<li><a href="index.html#communication-design">Communication Design</a></li>
+<li><a href="writing_research.html">Writing &amp; Research</a></li>
+<li><a href="resume.html">Resume</a></li>
+</ul>
+</nav>
+<!-- Sidebar Introduction -->
+<!-- Contact -->
+</div>
+</div>
+</div>
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
