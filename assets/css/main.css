@@ -2538,6 +2538,81 @@ body.design-lightbox-open {
   }
 }
 
+.image-lightbox {
+  align-items: center;
+  background: rgba(0, 0, 0, 0.86);
+  display: none;
+  inset: 0;
+  justify-content: center;
+  padding: 2rem;
+  position: fixed;
+  z-index: 30000;
+}
+
+.image-lightbox.active {
+  display: flex;
+}
+
+.image-lightbox-content {
+  max-width: min(92vw, 80rem);
+  max-height: 90vh;
+  text-align: center;
+}
+
+.image-lightbox-img {
+  display: block;
+  max-width: 100%;
+  max-height: 78vh;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: 0.25rem;
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.35);
+}
+
+.image-lightbox-caption {
+  color: #fff;
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin: 1rem auto 0 auto;
+  max-width: 52rem;
+}
+
+.image-lightbox-caption strong {
+  color: #fff;
+}
+
+.image-lightbox-close {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: #fff !important;
+  cursor: pointer;
+  font-size: 2.75rem;
+  height: 3rem;
+  line-height: 3rem;
+  padding: 0;
+  position: fixed;
+  right: 1.25rem;
+  top: 1rem;
+  width: 3rem;
+  z-index: 30001;
+}
+
+body.lightbox-open {
+  overflow: hidden;
+}
+
+@media screen and (max-width: 736px) {
+  .image-lightbox {
+    padding: 1rem;
+  }
+
+  .image-lightbox-img {
+    max-height: 72vh;
+  }
+}
+
 
 /* Final readability and sidebar guards */
 body, input, select, textarea,
