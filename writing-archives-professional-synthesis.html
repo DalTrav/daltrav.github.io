@@ -1,0 +1,358 @@
+<!DOCTYPE HTML>
+
+<!--
+	Editorial by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+<head>
+<title>Knowledge, Skills, and Abilities in Archives | Dalice Travillion</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, user-scalable=no" name="viewport"/>
+<link rel="icon" type="image/png" href="favicon.png"/>
+<link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<link href="assets/css/main.css" rel="stylesheet"/>
+<style>
+	.writing-hero {
+		max-width: 58rem;
+		margin: 0 auto 3.5rem auto;
+	}
+	.writing-hero p, .writing-piece p {
+		font-size: 125%;
+		line-height: 1.85;
+		margin-bottom: 1.35rem;
+	}
+	.writing-piece {
+		max-width: 62rem;
+		margin: 0 auto;
+	}
+	.writing-piece .piece-meta,
+	.writing-piece .visual,
+	.writing-piece .stat-row,
+	.writing-piece .overlap-note,
+	.writing-piece .glossary {
+		max-width: none;
+	}
+	.piece-meta {
+		border-left: solid 3px rgba(63, 95, 74, 0.55);
+		padding-left: 1rem;
+		margin: 1.5rem auto 3rem auto;
+		max-width: 58rem;
+	}
+	.piece-meta p {
+		margin-bottom: 0.6rem;
+		line-height: 1.65;
+	}
+	.section-label {
+		display: block;
+		color: #3F5F4A;
+		font-size: 95%;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		margin-bottom: 0.7rem;
+	}
+	.reflection-section {
+		margin: 0 0 3.75rem 0;
+	}
+	.reflection-section h2 {
+		margin-bottom: 0.75rem;
+	}
+	.takeaway-list {
+		columns: 2;
+		column-gap: 3rem;
+		margin-top: 1.25rem;
+	}
+	.takeaway-list li {
+		break-inside: avoid;
+		margin-bottom: 0.75rem;
+		line-height: 1.65;
+	}
+	.source-note {
+		border-top: solid 1px rgba(210, 215, 217, 0.85);
+		padding-top: 1.5rem;
+		margin-top: 2rem;
+	}
+	.source-note p {
+		font-size: 125%;
+		line-height: 1.65;
+	}
+	.callout-box {
+		background: rgba(63, 95, 74, 0.055);
+		border-left: solid 3px #3F5F4A;
+		padding: 1.25rem 1.4rem;
+		margin: 2rem 0;
+	}
+	.callout-box p {
+		margin-bottom: 0;
+	}
+	.next-links {
+		display: flex;
+		gap: 1rem;
+		flex-wrap: wrap;
+		margin-top: 2rem;
+	}
+	
+	.jump-links { display:flex; gap:0.6rem 0.6rem; flex-wrap:wrap; justify-content:center;margin:0 0 3rem 0; padding:0; list-style:none; }
+	.jump-links li { margin:0; padding:0; }
+	.jump-links-sections { margin-bottom:1.25rem; }
+	.jump-links a { display:inline-block; padding:0.5em 1.1em; font-size:0.9em; font-weight:600; line-height:1.2; border:1.5px solid #3F5F4A; border-radius:999px; color:#3F5F4A; background:transparent; text-decoration:none; transition:background-color 0.2s ease, color 0.2s ease; }
+	.jump-links a:hover, .jump-links a:focus-visible { background:#3F5F4A; color:#fff !important; border-color:#3F5F4A; }
+	.reflect-box { background: rgba(63, 95, 74, 0.055); border-left: solid 3px #3F5F4A; padding: 1.25rem 1.4rem; margin: 2rem 0 0 0; }
+	.reflect-box .section-label { margin-bottom:0.5rem; }
+	.reflect-box p { margin-bottom:0.9rem; }
+	.reflect-box p:last-child { margin-bottom:0; }
+	.references p { padding-left:2rem; text-indent:-2rem; font-size:125%; line-height:1.65; margin-bottom:1rem; }
+	.reflection-section h3 { margin-top:1.75rem; }
+	.visual { margin:2.25rem 0; max-width:58rem; }
+	.visual figcaption { font-size:0.88em; line-height:1.6; color:#6b7377; margin-top:0.75rem; }
+	.visual-title { display:block; font-weight:700; font-size:0.95em; margin-bottom:0.9rem; }
+	.step-strip { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:0.6rem; counter-reset:step; }
+	.step-strip li { position:relative; counter-increment:step; background:rgba(63,95,74,0.055); border-top:solid 3px #3F5F4A; padding:0.9rem 0.8rem 1rem 0.8rem; margin:0; line-height:1.45; font-size:0.9em; }
+	.step-strip li::before { content:counter(step); display:block; color:#3F5F4A; font-weight:700; font-size:0.8em; letter-spacing:0.08em; margin-bottom:0.3rem; }
+	.step-strip strong { display:block; font-size:1.05em; margin-bottom:0.25rem; }
+	.ksa-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.5rem; }
+	.ksa-grid > div { border-top:solid 3px #3F5F4A; background:rgba(63,95,74,0.055); padding:1.1rem 1.2rem 1.2rem 1.2rem; }
+	.ksa-grid h4 { color:#3F5F4A; letter-spacing:0.06em; text-transform:uppercase; font-size:0.85em; margin-bottom:0.7rem; }
+	.ksa-grid ul { margin:0; padding-left:1.1rem; }
+	.ksa-grid li { font-size:0.93em; line-height:1.5; margin-bottom:0.55rem; }
+	.bar-chart text { font-family:inherit; fill:#3d4449; }
+	.bar-chart .bar { fill:rgba(63,95,74,0.38); }
+	.bar-chart .bar-hi { fill:#3F5F4A; }
+	.bar-chart .axis { stroke:#c9cfd2; stroke-width:1; }
+	.stat-row { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.25rem; margin:2rem 0; max-width:58rem; }
+	.stat { border-left:solid 3px #3F5F4A; padding-left:1rem; }
+	.stat .num { display:block; font-size:2em; font-weight:700; color:#3F5F4A; line-height:1.1; }
+	.stat .lbl { display:block; font-size:0.88em; line-height:1.5; margin-top:0.3rem; }
+
+	.overlap-note { border:dashed 1px #3F5F4A; padding:1rem 1.25rem; margin:1.75rem 0 0 0; max-width:58rem; }
+	.overlap-note .section-label { margin-bottom:0.4rem; }
+	.overlap-note p { margin-bottom:0; font-size:125%; line-height:1.7; }
+	.compare { width:100%; border-collapse:collapse; font-size:0.92em; }
+	.compare th, .compare td { text-align:left; vertical-align:top; padding:0.8rem 0.9rem; border-bottom:solid 1px rgba(210,215,217,0.95); line-height:1.55; }
+	.compare thead th { background:rgba(63,95,74,0.08); color:#3F5F4A; font-size:0.85em; letter-spacing:0.06em; text-transform:uppercase; border-top:solid 3px #3F5F4A; }
+	.compare tbody th { color:#3F5F4A; width:8rem; }
+	.glossary { margin:1.5rem 0 0 0; max-width:62rem; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 3rem; }
+	.glossary div { break-inside:avoid; border-top:solid 1px rgba(210,215,217,0.95); padding:0.9rem 0 0.4rem 0; }
+	.glossary dt { font-weight:700; color:#3F5F4A; margin-bottom:0.25rem; }
+	.glossary dd { margin:0 0 0.5rem 0; font-size:0.95em; line-height:1.65; }
+	@media screen and (max-width: 980px) {
+		.glossary { grid-template-columns:1fr; }
+		.compare thead { display:none; }
+		.compare, .compare tbody, .compare tr, .compare th, .compare td { display:block; width:auto; }
+		.compare tbody th { padding-bottom:0.2rem; border-bottom:none; margin-top:1rem; border-top:solid 3px #3F5F4A; }
+		.compare td::before { content:attr(data-label); display:block; font-size:0.78em; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:#3F5F4A; margin-bottom:0.15rem; }
+	}
+	@media screen and (max-width: 980px) { .step-strip { grid-template-columns:repeat(3,minmax(0,1fr)); } .ksa-grid, .stat-row { grid-template-columns:1fr; } }
+	@media screen and (max-width: 480px) { .step-strip { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+	@media screen and (max-width: 980px) {
+		.takeaway-list { columns: 1; }
+	}
+</style>
+</head>
+<body class="is-preload">
+<div id="wrapper">
+<div id="main">
+<div class="inner">
+<header id="header">
+<a class="logo" href="index.html"><span class="site-name">Dalice Travillion</span><span class="site-title">Information &amp; Access</span></a>
+</header>
+<section class="writing-piece">
+<header class="major" style="text-align: center;">
+<h2>Knowledge, Skills, and Abilities in Archives</h2>
+<span class="descriptor">A professional synthesis of what archival work asks of an information professional, drawn from INFO 204: Information Professions, a course taken as part of San Jos&eacute; State University&rsquo;s Master of Library and Information Science (MLIS) program.</span>
+</header>
+<div class="piece-meta"><p><strong>Source / Origin:</strong> Professional Synthesis Project for INFO 204: Information Professions, San Jos&eacute; State University MLIS program.</p>
+<p><strong>Focus:</strong> A survey of the essential knowledge, skills, and abilities of archives work, with a reflection after each section.</p>
+<p><strong>How to read this page:</strong> Each section begins with a neutral survey of what the course materials and research say. A shaded reflection at the end of each section gives my own takeaways from the course.</p></div>
+
+<section class="reflection-section" id="context">
+<span class="section-label">Introduction</span>
+<h2>About This Synthesis</h2>
+<p>INFO 204 surveys the organizations where information professionals work and the environments those organizations operate in. Over the semester, the course covered leadership, resource and facilities management, policy and intellectual freedom, advocacy, diversity, data, marketing and outreach, career development, and trends in the field. The final assignment asked each student to step back from those weekly topics and reflect on what makes professional practice successful in an area of personal interest.</p>
+<p>I chose archives. This page is a survey of the knowledge, skills, and abilities I think archival work asks of a professional, built from the course textbook and seven additional scholarly and professional sources. I use the three terms as an organizing frame of my own: <em>knowledge</em> is what a professional needs to understand, <em>skills</em> are what a professional can do, and <em>abilities</em> are the habits of mind that let someone keep applying both as conditions change.</p>
+<p>Only some of the sources were written about archives. The textbook chapter on preservation and the Society of American Archivists materials are archival, while the others concern libraries more broadly. Two sources speak to the overlap directly: Saunders (2020) surveys the knowledge and skills academic librarians need, and Manning and Silva (2012) study archivists who also hold library responsibilities at colleges and universities. Where I apply a library source to archives, I say so. Archives is my main focus, but I am also considering academic librarianship as a closely related backup path. Where the sources show overlap between the two, I add a short note marked &ldquo;Overlap with academic librarianship,&rdquo; and the page includes a comparison table and a glossary of key terms. The page is organized in six sections plus a glossary, and each section ends with a short reflection in my own voice.</p>
+<ul class="jump-links jump-links-sections">
+<li><a href="#work">1. The Work</a></li>
+<li><a href="#knowledge">2. Knowledge</a></li>
+<li><a href="#skills">3. Skills</a></li>
+<li><a href="#abilities">4. Abilities</a></li>
+<li><a href="#together">5. Putting It Together</a></li>
+<li><a href="#path">6. Moving Forward</a></li>
+</ul>
+<ul class="jump-links">
+<li><a href="#glossary">Key Terms</a></li>
+<li><a href="#references">References</a></li>
+</ul>
+</section>
+
+<section class="reflection-section" id="work">
+<span class="section-label">Section 1</span>
+<h2>What Archives Work Involves</h2>
+<p>Archives sit within a family of related practices, and the textbook is careful to separate them. Skinner (2022) distinguishes curation, which covers the active management of collections across their useful life, from preservation, which covers the actions that keep materials usable over time, and from conservation, which treats the physical condition of an item. Lifecycle management ties these together by asking what care an object needs at each stage.</p>
+<p>The chapter also traces how the field arrived at its current practices. Skinner (2022) describes milestones that include the brittle books problem, the response to the 1966 Florence flood, preservation legislation such as the National Historic Preservation Act, and the later growth of digital preservation. Each moment widened what the profession understood preservation to include, from rescuing individual objects to planning for whole collections.</p>
+<p>For digital materials, the chapter describes preservation as ongoing activity rather than a one-time step. Common approaches include refreshing media, reformatting files, replicating copies, and emulating older software environments. The threats it names are format obsolescence, media failure, and security risks. Skinner (2022) also covers audiovisual materials, which bring their own fragility, and introduces the Digital Preservation Outreach and Education (DPOE) model, which frames the work as six steps (see Figure 1).</p>
+<figure class="visual"><span class="visual-title">Figure 1. The six DPOE steps for digital preservation</span><ol class="step-strip"><li><strong>Identify</strong>Know what digital content you hold.</li><li><strong>Select</strong>Decide what is worth keeping.</li><li><strong>Store</strong>Put copies in a secure location.</li><li><strong>Protect</strong>Guard content against loss and change.</li><li><strong>Manage</strong>Keep care and records going over time.</li><li><strong>Provide</strong>Make it available for use.</li></ol><figcaption>Step names are from Skinner (2022). The one-line descriptions are my own summary.</figcaption></figure>
+<p>Skinner (2022) closes with issues the field is still working through, including web archiving, data rescue, born-digital workflows, digital art, game preservation, and social media. These are areas where the profession has to decide what to keep before the materials disappear.</p><div class="overlap-note"><span class="section-label">Overlap with academic librarianship</span><p>Preservation is not only an archivist&rsquo;s concern. In Gwyer&rsquo;s (2018) survey, archives and special collections and the institutional research repository were two of the most common responsibilities of academic library directors (Table 1, p. 436). An academic librarian who works with special collections or a repository would use the same concepts, from lifecycle thinking to the six steps in Figure 1. Saunders (2020) adds a caution: in her national survey, 73% of academic librarians rated the management of archival records and manuscripts as a specialized skill, and only 2% rated it core (see Figure 5). Archival work is part of academic librarianship, but not something every academic librarian does.</p></div>
+<div class="reflect-box"><span class="section-label">My Reflection</span><p>The part of this chapter that stayed with me is that preservation and access are one job, not two. The last of the six steps is &ldquo;provide,&rdquo; which tells me a well-kept collection that nobody can use has missed the point.</p><p>I also took from the chapter that selection is never neutral. Choosing what to keep also decides what disappears, and Skinner (2022) treats that as a political act. That framing is the lens I use for the rest of this page, because it turns every later topic, from policy to outreach, into a question about whose records get kept and who can reach them.</p></div>
+</section>
+
+<section class="reflection-section" id="knowledge">
+<span class="section-label">Section 2</span>
+<h2>Core Knowledge: Preservation, Policy, and Ethics</h2>
+<h3 style="font-style: normal; text-transform: uppercase;">Preservation and standards</h3>
+<p>The first body of knowledge is technical. Skinner (2022) points to shared standards that give the field a common language, including the OAIS reference model (ISO 14721), PREMIS for preservation metadata, and ISO 16363 for auditing trustworthy repositories. Knowing the vocabulary lets an archivist plan storage, describe actions taken on a file, and explain those choices to colleagues and funders.</p>
+<h3 style="font-style: normal; text-transform: uppercase;">Policy before technology</h3>
+<p>Lund (2022) argues that organizations adopt new technology faster than they think through its consequences, and that policy should come first. His examples are virtual reality and data analytics, but the reasoning is general. Libraries often must collect some personal data, so he recommends a policy written in plain language that states what is collected and why, and that gives people real consent rather than burying questionable practices in a long disclaimer. He also raises questions about how data is stored and secured, notes that these questions are often overlooked outside of university research review, and advises starting from a policy and revising it over time. Because a policy that works for one library may not work for another, he suggests borrowing from similar organizations while adapting to local context (Lund, 2022).</p>
+<h3 style="text-transform: uppercase;">Professional ethics</h3>
+<p>The Society of American Archivists (2025) pairs a set of core values with a code of ethics. The code asks archivists to promote open and equitable access, to protect the privacy of donors and of the people documented in records, and to make appraisal and acquisition decisions mindfully, in consultation with colleagues, creators, and communities. Where access must be restricted, the restriction should be transparent and documented. Advocacy for archival programs and for the use of the historical record appears in the core values rather than in the code (Society of American Archivists, 2025).</p>
+<p>Huggins (2022) adds a point about where this ethical grounding comes from. She notes that a Master of Library and Information Science program conveys foundational knowledge of library values and professional ethics, and she argues that organizations should make those values explicit for any manager who has not had that training.</p><div class="overlap-note"><span class="section-label">Overlap with academic librarianship</span><p>Lund&rsquo;s (2022) argument was written for libraries in general, so his points about plain-language data policies and real consent apply directly to an academic library&rsquo;s patron and research data. The SAA&rsquo;s commitment to open and equitable access also sits close to the library values Huggins (2022) describes. In both settings, a professional is expected to treat policy and ethics as part of the daily work.</p></div>
+<div class="reflect-box"><span class="section-label">My Reflection</span><p>Reading Lund next to the SAA code, I noticed they ask the same thing of an archivist: be clear with people before you handle what belongs to them. Lund wrote about library patrons, but a donor handing over family papers is in a similar position, and a deed of gift or an access policy is where that clarity lives.</p><p>This section changed how I think about technology. I used to treat a new tool as the interesting part and the policy as paperwork. After this course, I see the policy as the part that protects people, and the tool as something I should be able to explain and justify. Huggins&rsquo;s point also makes me value the ethics coursework in the MLIS more than I expected to at the start.</p></div>
+</section>
+
+<section class="reflection-section" id="skills">
+<span class="section-label">Section 3</span>
+<h2>Core Skills: Management, Communication, and Advocacy</h2>
+<h3 style="text-transform: uppercase;">Management skills</h3>
+<p>Huggins (2022), writing as the executive director of a public library system, lists the skills she looks for in managers: project management, a social work mindset, human-centered design, data analytics and program evaluation, public speaking and media relations, and community and relationship building. She notes that many of these come from experience outside an MLIS. The iSchool faculty she surveyed named community engagement and advocacy, public speaking and communication, partnership building, and a commitment to equity, diversity, and inclusion as essential (Huggins, 2022). Her column concerns public library management, but the skills transfer to running an archives program.</p>
+<p>Her argument also has an equity side. She reports that her library removed the MLIS requirement for branch manager positions in 2017, and that the number of branch managers who are people of color grew from one to seven of thirteen locations afterward (Huggins, 2022). She cites American Library Association data showing that MLIS graduates are overwhelmingly white (86%) as part of the reasoning. This is one library&rsquo;s experience and not a general finding, but it shows that decisions about required credentials affect who enters the field.</p>
+<h3 style="text-transform: uppercase;">Communication and marketing</h3>
+<p>Alman (2022) frames marketing as something that grows out of an organization&rsquo;s strategic plan and goals and aims its messages at specific groups. A brand, in her account, is the organization&rsquo;s identity delivered as one consistent message, and every employee, in any role, shapes how the public sees the organization.</p>
+<h3 style="text-transform: uppercase;">Everyday advocacy</h3>
+<p>Nemec-Loise (2016) takes on common advocacy myths in a column for youth services librarians. Her central claim is that advocacy is mostly relationships, including those with coworkers, supervisors, and administrators as well as legislators. She argues that it is not only about asking for money, that it happens inside the organization as well as outside it, and that it is part of every staff member&rsquo;s job. She also advises identifying key stakeholders and tailoring messages to them with value-based language, and she describes small daily steps as the way to build a community of advocates before a crisis arrives (Nemec-Loise, 2016). Her examples come from youth services, so applying them to archives is my own extension of her argument.</p><div class="overlap-note"><span class="section-label">Overlap with academic librarianship</span><p>The same skills carry over to academic libraries, though the audiences change. Instead of donors and community researchers, the key stakeholders might be faculty, students, and campus administrators. Gwyer (2018) reports that academic library leaders struggle to demonstrate value and need to align with the institution&rsquo;s strategy, which is the same planning-and-messaging work Alman (2022) and Nemec-Loise (2016) describe. Huggins&rsquo;s (2022) list of project management, data analysis, and community engagement is written for public libraries, and I read it as relevant to academic settings as well. Saunders (2020) supports this from the academic side. Her survey found that interpersonal communication (89%), writing (80%), and customer service (66%) were among the skills most academic librarians rated as core, while advocacy (38%) and marketing and outreach (23%) were rated core less often (see Figure 5).</p></div>
+<div class="reflect-box"><span class="section-label">My Reflection</span><p>These sources taught me the same lesson from different angles: the work does not speak for itself. A carefully processed collection still needs someone to explain why it matters, to the right audience, in language that audience cares about.</p><p>What reassured me most was Nemec-Loise&rsquo;s point that advocacy is already part of ordinary work. Answering a researcher&rsquo;s question well or explaining why a collection is arranged a certain way is advocacy in small form, and that makes it feel like a skill I can practice, not a separate job I have to be ready for later. Alman&rsquo;s reminder that every employee shapes the public&rsquo;s impression points the same way.</p></div>
+</section>
+
+<section class="reflection-section" id="abilities">
+<span class="section-label">Section 4</span>
+<h2>Core Abilities: Adaptability, Alignment, and Learning</h2>
+<p>Gwyer (2018) reports on interviews with 12 senior managers at U.K. universities and a survey of 88 academic library directors. The managers generally saw libraries as positive for student satisfaction and as reliable, a &ldquo;safe pair of hands&rdquo; (p. 433), but they did not always see them as innovative or willing to take risks. They expected continuing change and said library leaders need to offer innovative solutions and to align the library&rsquo;s strategy with the institution&rsquo;s. Their advice was to see the role broadly, to build knowledge of the wider institution, and to take on challenging areas (Gwyer, 2018). Gwyer also summarizes earlier research that names vision, integrity, management, collaboration, and communication as top leadership skills (Binh, 2015, as cited in Gwyer, 2018).</p>
+<p>One survey result is directly relevant here. Archives and special collections was the most common area of responsibility among the directors, reported by 65 of the 88 (Gwyer, 2018, Table 1), as Figure 2 shows. In other words, archival work is often embedded in a larger organization and led by people who answer to its wider priorities.</p>
+<div class="stat-row">
+<div class="stat"><span class="num">65 of 88</span><span class="lbl">directors were responsible for archives and special collections</span></div>
+<div class="stat"><span class="num">12</span><span class="lbl">senior university managers interviewed about library leadership</span></div>
+<div class="stat"><span class="num">4 of 88</span><span class="lbl">directors reported directly to the vice-chancellor or head of the institution</span></div>
+</div>
+<figure class="visual">
+<span class="visual-title">Figure 2. Areas of responsibility reported by 88 U.K. library directors (selected)</span>
+<svg class="bar-chart" role="img" aria-labelledby="chart-t chart-d" viewBox="0 0 640 262" width="100%" preserveAspectRatio="xMinYMin meet">
+<title id="chart-t">Bar chart of library director responsibilities</title>
+<desc id="chart-d">Archives and special collections is the most common area of responsibility, reported by 65 of 88 directors, followed by institutional research repository (55), research support (53), academic study skills (38), virtual learning environment (18), and student IT support (16).</desc>
+<line class="axis" x1="260" y1="6" x2="260" y2="256"/><text x="0" y="31" font-size="13">Archives and special collections</text><rect class="bar-hi" x="260" y="14" width="340" height="24" rx="2"/><text x="608" y="31" font-size="13" font-weight="700">65</text><text x="0" y="71" font-size="13">Institutional research repository</text><rect class="bar" x="260" y="54" width="288" height="24" rx="2"/><text x="556" y="71" font-size="13" font-weight="700">55</text><text x="0" y="111" font-size="13">Research support</text><rect class="bar" x="260" y="94" width="277" height="24" rx="2"/><text x="545" y="111" font-size="13" font-weight="700">53</text><text x="0" y="151" font-size="13">Academic study skills</text><rect class="bar" x="260" y="134" width="199" height="24" rx="2"/><text x="467" y="151" font-size="13" font-weight="700">38</text><text x="0" y="191" font-size="13">Virtual learning environment / e-learning</text><rect class="bar" x="260" y="174" width="94" height="24" rx="2"/><text x="362" y="191" font-size="13" font-weight="700">18</text><text x="0" y="231" font-size="13">Student IT support</text><rect class="bar" x="260" y="214" width="84" height="24" rx="2"/><text x="352" y="231" font-size="13" font-weight="700">16</text></svg>
+<figcaption>Data from Table 1 in Gwyer (2018, p. 436). I selected the six most common areas from the longer table; the highlighted bar is archives and special collections.</figcaption>
+</figure>
+<div class="overlap-note"><span class="section-label">Overlap with academic librarianship</span><p>This is the section where the two paths overlap most clearly, since Gwyer (2018) studied academic libraries directly. Her findings about adapting to change, aligning with the institution, and seeing the role broadly would apply to an academic librarian as much as to an archivist working inside a university. Manning and Silva (2012) show the strain of that breadth: dual archivist/librarians most often named time as their challenge (65%), which makes the ability to prioritize and keep learning a practical need and not just a nice trait.</p></div><p>Huggins (2022) adds a point about learning. Libraries can either hire people who already have needed skills or invest in current staff, and the second option costs money and sustained support. Her own library, for example, paid for project management and career counselor certifications for existing employees (Huggins, 2022).</p>
+<div class="reflect-box"><span class="section-label">My Reflection</span><p>Gwyer&rsquo;s findings changed my picture of where archives live. I had imagined an archive as a self-contained unit, but this research suggests that archivists work inside larger organizations, so being able to connect the collection to the institution&rsquo;s goals is part of the job.</p><p>From both articles I came away with adaptability as the ability that holds the others together. Technology, standards, and expectations keep changing, so the habit of learning matters more than any single tool I could master today. I also noticed that the advice to take on &ldquo;problem&rdquo; areas is a form of risk-taking that the course never asked of me directly, and I want to remember it.</p></div>
+</section>
+
+<section class="reflection-section" id="together">
+<span class="section-label">Section 5</span>
+<h2>Putting It Together</h2>
+<p>Laid side by side, the sources describe three layers of professional practice (see Figure 3). The knowledge layer supplies the standards, policies, and ethical commitments that define what responsible work looks like. The skills layer covers the management, communication, and advocacy that make the work visible and sustainable. The abilities layer, adaptability, alignment, and deliberate learning, keeps both layers current.</p>
+<figure class="visual" style="max-width:68rem"><span class="visual-title">Figure 3. How the sources map onto knowledge, skills, and abilities</span>
+<div class="ksa-grid">
+<div><h4>Knowledge</h4><ul><li>Curation, preservation, and conservation concepts (Skinner, 2022)</li><li>Standards such as OAIS and PREMIS (Skinner, 2022)</li><li>Policy before technology (Lund, 2022)</li><li>Access, privacy, and appraisal ethics (Society of American Archivists, 2025)</li></ul></div>
+<div><h4>Skills</h4><ul><li>Project management, evaluation, and data analysis (Huggins, 2022)</li><li>Marketing planning and consistent branding (Alman, 2022)</li><li>Relationship-based advocacy (Nemec-Loise, 2016)</li><li>Community engagement and public speaking (Huggins, 2022)</li></ul></div>
+<div><h4>Abilities</h4><ul><li>Adapting to continuous change (Gwyer, 2018)</li><li>Aligning with the wider organization (Gwyer, 2018)</li><li>Learning on purpose (Huggins, 2022)</li><li>Planning a career deliberately (Dority, 2022)</li></ul></div>
+</div></figure>
+<p>The same three layers also help compare the two paths I am considering. Figure 4 shows where the sources point to overlap between archives and academic librarianship.</p><figure class="visual" style="max-width:68rem"><span class="visual-title">Figure 4. Archives and academic librarianship: where the sources show overlap</span>
+<table class="compare">
+<thead><tr><th></th><th>Archives</th><th>Academic librarianship</th><th>Shared ground</th></tr></thead>
+<tbody>
+<tr><th scope="row">Knowledge</th><td data-label="Archives">Preservation standards such as OAIS and PREMIS; appraisal and privacy ethics (Skinner, 2022; Society of American Archivists, 2025)</td><td data-label="Academic librarianship">Institutional repositories, research support, and study-skills services (Gwyer, 2018); ethics and evaluating resources rated core (Saunders, 2020)</td><td data-label="Shared ground">Policy before technology; library and professional values (Lund, 2022; Huggins, 2022); professional ethics rated core (Saunders, 2020)</td></tr>
+<tr><th scope="row">Skills</th><td data-label="Archives">Explaining a collection&rsquo;s value to donors, researchers, and funders (my extension of Nemec-Loise, 2016); outreach named as a top benefit of the role (Manning &amp; Silva, 2012)</td><td data-label="Academic librarianship">Demonstrating value to the university and its senior leaders (Gwyer, 2018); communication and writing rated core (Saunders, 2020)</td><td data-label="Shared ground">Planning, consistent messaging, and relationship-based advocacy (Alman, 2022; Nemec-Loise, 2016)</td></tr>
+<tr><th scope="row">Abilities</th><td data-label="Archives">Making decisions about what to keep before materials disappear (Skinner, 2022)</td><td data-label="Academic librarianship">Leading through change and strategic alignment (Gwyer, 2018)</td><td data-label="Shared ground">Adaptability and deliberate learning (Gwyer, 2018; Huggins, 2022)</td></tr>
+</tbody></table>
+<figcaption>The &ldquo;Archives&rdquo; and &ldquo;Academic librarianship&rdquo; columns are my own sorting of what the sources describe. Gwyer (2018), Saunders (2020), and Manning and Silva (2012) are the sources that address academic libraries directly.</figcaption></figure><figure class="visual"><span class="visual-title">Figure 5. Percent of academic librarians who rated each knowledge or skill as core</span>
+<svg class="bar-chart" role="img" aria-labelledby="c5-t c5-d" viewBox="0 0 700 262" width="100%" preserveAspectRatio="xMinYMin meet">
+<title id="c5-t">Bar chart of core skills rated by academic librarians</title>
+<desc id="c5-d">Interpersonal communication 89 percent, writing 80 percent, customer service 66 percent, advocacy 38 percent, marketing and outreach 23 percent, and management of archival records and manuscripts 2 percent.</desc>
+<line class="axis" x1="330" y1="6" x2="330" y2="256"/><text x="0" y="31" font-size="13">Interpersonal communication</text><rect class="bar" x="330" y="14" width="300" height="24" rx="2"/><text x="638" y="31" font-size="13" font-weight="700">89%</text><text x="0" y="71" font-size="13">Writing</text><rect class="bar" x="330" y="54" width="270" height="24" rx="2"/><text x="608" y="71" font-size="13" font-weight="700">80%</text><text x="0" y="111" font-size="13">Customer service</text><rect class="bar" x="330" y="94" width="222" height="24" rx="2"/><text x="560" y="111" font-size="13" font-weight="700">66%</text><text x="0" y="151" font-size="13">Advocacy</text><rect class="bar" x="330" y="134" width="128" height="24" rx="2"/><text x="466" y="151" font-size="13" font-weight="700">38%</text><text x="0" y="191" font-size="13">Marketing / outreach</text><rect class="bar" x="330" y="174" width="78" height="24" rx="2"/><text x="416" y="191" font-size="13" font-weight="700">23%</text><text x="0" y="231" font-size="13">Management of archival records and manuscripts</text><rect class="bar-hi" x="330" y="214" width="7" height="24" rx="2"/><text x="345" y="231" font-size="13" font-weight="700">2%</text></svg>
+<figcaption>Percentages from Saunders (2020), based on a survey of 830 academic librarians. I selected six items from the longer list; the highlighted bar is the one archival item. The survey asked about knowledge and skills, so this chart shows how many respondents called each one &ldquo;core.&rdquo;</figcaption></figure><p>Manning and Silva (2012) look at the overlap from the archivist&rsquo;s side. They surveyed archivists at U.S. colleges and universities and found that about half of the 296 qualifying respondents (150) were dual archivist/librarians, meaning archivists who also hold library responsibilities. The most common library duty was special collections librarianship (64%), and more than half also did library instruction and reference. Respondents named time (65%) and nonarchival work interfering with archival work (42%) as the biggest challenges, and outreach or promotion (30%) as the most common benefit, with interaction with faculty and with the main library each cited by 24%. The authors conclude that the challenges rival the benefits (Manning &amp; Silva, 2012).</p>
+<p>Taken together, these two studies describe the overlap from both directions. Saunders (2020) suggests that communication and ethics are what academic librarians share, with archival management as a specialty, while Manning and Silva (2012) show that many university archivists already work across both roles.</p><p>The layers also depend on each other. A policy only protects people if someone can explain it clearly. An advocacy message only persuades if it is grounded in standards the audience can trust. And a preservation plan only survives if its author can adapt it when formats and funding change.</p>
+<div class="reflect-box"><span class="section-label">My Reflection</span><p>The main thing I take from INFO 204 is that archival work has a technical core and a human outer layer, and neither one works alone. Before this course I thought of the profession mostly through its collections. Now I think of it as a set of commitments to the people who give materials, the people who use them, and the organization that pays for their care.</p><p>Comparing archives with academic librarianship also reassured me. The two paths draw on much of the same preservation knowledge, policy thinking, and advocacy, so what I am learning now prepares me for either one. The two added studies also made me realistic about the tradeoff, since a hybrid role can offer variety but strains time.</p></div>
+</section>
+
+<section class="reflection-section" id="path">
+<span class="section-label">Section 6</span>
+<h2>Moving Forward: Planning a Professional Path</h2>
+<p>Dority (2022) treats career management as ongoing planning and offers an example of an archives student who intends to take every archives course, join the student archives group, and look for internships early. The advice is to be deliberate and to build experience while still in school, rather than waiting until graduation. The same approach of choosing courses, joining student groups, and seeking internships early could be applied to academic librarianship, which is my extension of her example and not something she discusses.</p>
+<div class="callout-box"><p><strong>Core idea:</strong> Good archival practice combines preservation and access, clear policy, steady advocacy, and a willingness to keep learning.</p></div>
+<div class="reflect-box"><span class="section-label">My Reflection</span><p>INFO 204 gave me a clearer map of the field than I started with. The strongest takeaway is that archives work depends on the human side as much as the technical side, with ethics, communication, and adaptability all resting on top of preservation knowledge.</p><p>I plan to keep building toward archives work, with academic librarianship as a related path (a combined role of the kind Manning and Silva, 2012, describe would draw on both), and I will carry these course takeaways into whatever collection or organization I join first.</p></div>
+<div class="source-note"><p><strong>Note:</strong> This page synthesizes the course textbook and seven additional scholarly and professional sources. Sources written for libraries are applied to archives, and to academic librarianship, where I say so.</p></div>
+</section>
+
+<section class="reflection-section" id="glossary">
+<span class="section-label">Reference</span>
+<h2>Key Terms</h2>
+<p>Short, plain-language definitions of terms used on this page. Where a source defines or discusses a term, it is cited, and the wording is my own summary.</p>
+<dl class="glossary">
+<div><dt>Advocacy</dt><dd>Speaking up for a library or archive and its value, in this course mostly through everyday relationships (Nemec-Loise, 2016).</dd></div>
+<div><dt>Appraisal</dt><dd>The process of deciding which materials an archive will acquire and keep. The SAA code asks that these decisions be made mindfully (Society of American Archivists, 2025).</dd></div>
+<div><dt>Archives and special collections</dt><dd>Collections of unique or rare materials, often managed within a larger organization such as a university library (Gwyer, 2018).</dd></div>
+<div><dt>Brand</dt><dd>An organization&rsquo;s identity, delivered as one consistent message (Alman, 2022).</dd></div>
+<div><dt>Conservation</dt><dd>Work that addresses the physical condition of an individual item (Skinner, 2022).</dd></div>
+<div><dt>Curation</dt><dd>The active management of collections across their useful life (Skinner, 2022).</dd></div>
+<div><dt>Deed of gift</dt><dd>A written agreement in which a donor transfers materials to a repository. In this page I use it as an example of a clear policy document.</dd></div>
+<div><dt>DPOE</dt><dd>Digital Preservation Outreach and Education, a model that describes digital preservation as six steps: identify, select, store, protect, manage, and provide (Skinner, 2022).</dd></div>
+<div><dt>Dual archivist/librarian</dt><dd>An archivist who also holds library responsibilities, such as special collections librarianship, instruction, or reference (Manning &amp; Silva, 2012).</dd></div>
+<div><dt>Emulation</dt><dd>Recreating an older software environment so that older digital files can still be used (Skinner, 2022).</dd></div>
+<div><dt>Institutional repository</dt><dd>A university&rsquo;s service for collecting and sharing its research outputs. Gwyer (2018) lists it as a common library responsibility.</dd></div>
+<div><dt>ISO 16363</dt><dd>A standard for auditing whether a digital repository can be trusted to preserve what it holds (Skinner, 2022).</dd></div>
+<div><dt>Lifecycle management</dt><dd>Considering what care an object needs at each stage of its life (Skinner, 2022).</dd></div>
+<div><dt>OAIS</dt><dd>The Open Archival Information System reference model, published as ISO 14721, which gives digital preservation a shared framework (Skinner, 2022).</dd></div>
+<div><dt>PREMIS</dt><dd>A standard for preservation metadata, meaning records of the actions taken to keep digital materials usable (Skinner, 2022).</dd></div>
+<div><dt>Preservation</dt><dd>The actions that keep materials usable over time, including refreshing, reformatting, replicating, and emulating (Skinner, 2022).</dd></div>
+<div><dt>Refreshing, reformatting, and replicating</dt><dd>Three digital preservation approaches: copying content to new media, converting files to current formats, and keeping multiple copies (Skinner, 2022).</dd></div>
+</dl>
+</section>
+
+<section class="reflection-section references" id="references">
+<div class="source-note"></div>
+<h2>References</h2>
+<p>Alman, S. W. (2022). Communication, marketing, and outreach strategies. In S. Hirsh (Ed.), <em>Information services today: An introduction</em> (3rd ed.). Rowman &amp; Littlefield.</p>
+<p>Dority, G. K. (2022). Career management. In S. Hirsh (Ed.), <em>Information services today: An introduction</em> (3rd ed.). Rowman &amp; Littlefield.</p>
+<p>Gwyer, R. (2018). &ldquo;This is an opportunity for librarians to reinvent themselves, but it is about moving out of their areas&rdquo;: New roles for library leaders? <em>New Review of Academic Librarianship, 24</em>(3&ndash;4), 428&ndash;441. <a href="https://doi.org/10.1080/13614533.2018.1473258">https://doi.org/10.1080/13614533.2018.1473258</a></p>
+<p>Huggins, M. (2022). MLIS required? Rethinking the skills and knowledge necessary for managing in a public library. <em>Journal of Library Administration, 62</em>(6), 840&ndash;846. <a href="https://doi.org/10.1080/01930826.2022.2102384">https://doi.org/10.1080/01930826.2022.2102384</a></p>
+<p>Lund, B. (2022). Policy before technology: Don&rsquo;t outkick the coverage. <em>Information Technology and Libraries, 41</em>(1), 1&ndash;3. <a href="https://doi.org/10.6017/ital.v41i1.14773">https://doi.org/10.6017/ital.v41i1.14773</a></p>
+<p>Manning, M., &amp; Silva, J. (2012). Dual archivist/librarians: Balancing the benefits and challenges of diverse responsibilities. <em>College &amp; Research Libraries, 73</em>(2), 164&ndash;181. <a href="https://doi.org/10.5860/crl-222">https://doi.org/10.5860/crl-222</a></p>
+<p>Nemec-Loise, J. (2016). Everyday advocacy: Top ten advocacy myths&ndash;busted! <em>Children and Libraries, 14</em>(1), 34&ndash;35. <a href="https://doi.org/10.5860/cal.14n1.34">https://doi.org/10.5860/cal.14n1.34</a></p>
+<p>Saunders, L. (2020). Core knowledge and specialized skills in academic libraries. <em>College &amp; Research Libraries, 81</em>(2), 288&ndash;311. <a href="https://doi.org/10.5860/crl.81.2.288">https://doi.org/10.5860/crl.81.2.288</a></p>
+<p>Skinner, K. (2022). Curation and preservation. In S. Hirsh (Ed.), <em>Information services today: An introduction</em> (3rd ed.). Rowman &amp; Littlefield.</p>
+<p>Society of American Archivists. (2025). <em>SAA core values statement and code of ethics</em>. <a href="https://www2.archivists.org/statements/saa-core-values-statement-and-code-of-ethics">https://www2.archivists.org/statements/saa-core-values-statement-and-code-of-ethics</a></p>
+</section>
+
+<div class="next-links">
+<a class="button" href="writing_research.html">Back to Writing &amp; Research</a>
+<a class="button" href="index.html#archival-collections">View Projects</a>
+</div>
+</section>
+<footer class="site-footer">
+<p class="copyright">&copy; Dalice Travillion.</p>
+</footer>
+</div>
+</div>
+<div class="inactive" id="sidebar">
+<div class="inner">
+<nav id="menu">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="index.html#archival-collections">Archival &amp; Collections</a></li>
+<li><a href="index.html#access-experience">Access &amp; Experience</a></li>
+<li><a href="index.html#communication-design">Communication Design</a></li>
+<li><a href="writing_research.html">Writing &amp; Research</a></li>
+<li><a href="resume.html">Resume</a></li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
