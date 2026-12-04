@@ -104,13 +104,40 @@
 
 			#archival-collections > header.major,
 			#access-experience > header.major,
+			#featured-writing > header.major,
 			#communication-design > header.major {
 				text-align: center;
 			}
 			#archival-collections > header.major > :last-child,
 			#access-experience > header.major > :last-child,
+			#featured-writing > header.major > :last-child,
 			#communication-design > header.major > :last-child {
 				padding-left: 0.75em;
+			}
+			.home-writing-grid {
+				display: grid;
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+				gap: 2rem;
+				margin-top: 2rem;
+			}
+			.home-writing-card {
+				border-top: solid 3px rgba(63, 95, 74, 0.45);
+				padding-top: 1.25rem;
+			}
+			.home-writing-card h3 { margin-bottom: 0.35rem; }
+			.home-writing-card p { line-height: 1.75; margin-bottom: 1.1rem; }
+			.home-writing-type {
+				display: block;
+				color: #3F5F4A;
+				font-size: 0.85em;
+				font-weight: 700;
+				letter-spacing: 0.075em;
+				text-transform: uppercase;
+				margin-bottom: 0.75rem;
+			}
+			.home-writing-more { margin-top: 2.5rem; }
+			@media screen and (max-width: 980px) {
+				.home-writing-grid { grid-template-columns: 1fr; }
 			}
 			.section-intro {
 				margin: 0 0 2rem 0;
@@ -213,8 +240,8 @@
 <div class="content">
 <header>
 <h1>Hi, I’m Dalice.</h1>
-<h2>Archives &amp; Information Access</h2>
-<p style="text-align: left;" class="subhead">I arrange and describe collections both old and new, so what’s in them doesn’t get lost.</p>
+<h2 style="line-height: 1.8;">Archives &amp; Information Access</h2>
+<p style="text-align: left; font-size: 1.1em; line-height: 1.5; letter-spacing: 0em; font-weight: 500; text-transform: uppercase; font-style: normal; word-spacing: 9px;" class="subhead">I help collections tell their stories through careful arrangement and clear description, so their contents stay findable and understood.</p>
 </header>
 <p style="text-align: left;" class="intro-copy">I’m pursuing my MLIS, with a background in graphic design and teaching that shows up in how I think about access and instruction. This portfolio centers on archival and collections work. The projects here walk through real materials, from found photographs to antique diaries, alongside related work in UX and communication design.</p>
 </div>
@@ -281,6 +308,30 @@
 </ul>
 </article>
 </div>
+</section>
+<!-- Featured Writing -->
+<section id="featured-writing">
+<header class="major">
+<h2>Featured Writing</h2>
+<span class="descriptor">Recent research and reflection on access, description, and archival practice.</span>
+</header>
+<div class="home-writing-grid">
+<article class="home-writing-card">
+<span class="home-writing-type">Research paper</span>
+<h3>Wikipedia Editors and the Libraries That Could Serve Them</h3>
+<p>A research paper on Wikipedia's volunteer editors as an information community, examining how they find and judge sources and how libraries could serve them through standing source-finding help, staff training, and local-language partnerships.</p>
+<ul class="actions"><li><a class="button" href="writing-wikipedia-information-community.html">Read More</a></li></ul>
+</article>
+<article class="home-writing-card">
+<span class="home-writing-type">Professional synthesis</span>
+<h3>Knowledge, Skills, and Abilities in Archives</h3>
+<p>A professional synthesis of what archival work asks of an information professional, drawn from INFO 204 and supporting scholarship, with a reflection after each section.</p>
+<ul class="actions"><li><a class="button" href="writing-archives-professional-synthesis.html">Read More</a></li></ul>
+</article>
+</div>
+<ul class="actions special home-writing-more">
+<li><a class="button big" href="writing_research.html">View All Writing &amp; Research</a></li>
+</ul>
 </section>
 <!-- Communication Design -->
 <section id="communication-design">
